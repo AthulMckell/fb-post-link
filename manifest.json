@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "FB Post Link Copier",
+  "version": "1.0",
+  "description": "Copy post links from public Facebook pages",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://www.facebook.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
